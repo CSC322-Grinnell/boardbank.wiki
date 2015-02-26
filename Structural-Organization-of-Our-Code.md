@@ -6,7 +6,7 @@
 * <strong> config/ </strong> --- Contains the routes file
 * config.ru --- ???
 * coverage/ --- 
-<strong> db/ </strong> --- Contains our migrations
+* <strong> db/ </strong> --- Contains our migrations
 * doc/
 * <strong> features/ </strong> --- Contains our Cucumber test
 * Gemfile
