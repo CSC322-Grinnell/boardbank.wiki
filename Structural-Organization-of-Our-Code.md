@@ -1,7 +1,8 @@
 /boardbank
 
 <h1> /BoardBank </h1>
-* <strong> app/ </strong>  --- Most of our code
+* <strong> app/ </strong>
+* * * App has most of our code, our MVC
 * boardbank/ --- Empty folder
 * <strong> config/ </strong> --- Contains the routes file
 * config.ru --- ???
